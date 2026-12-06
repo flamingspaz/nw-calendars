@@ -3,22 +3,6 @@ VERSION:2.0
 PRODID:-//Pesky Potato//pesky.moe//EN
 X-WR-CALNAME:Wembley Stadium
 BEGIN:VEVENT
-SUMMARY:17:30 England v Ukraine
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-UID:7242ccadd6d438d539740f3b73c4a51f19ee8cc6@flamingspaz.github.io
-DESCRIPTION:The 2025 European champions will meet Ukraine under the arch o
- n Saturday 5 December 2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:17:30 England v Ukraine - Away Supporters
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-UID:ab2e97b609d0d330340549ac2c3d330f13cd5c45@flamingspaz.github.io
-DESCRIPTION:Ukraine will meet England under the arch on Saturday 5 Decembe
- r 2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Carabao Cup Final
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
