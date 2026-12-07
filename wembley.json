@@ -1,12 +1,17 @@
 {
-  "generated": "2026-12-06T14:15:59.726864+00:00",
+  "generated": "2026-12-07T16:46:25.569368+00:00",
   "next": {
-    "summary": "The Carabao Cup Final",
-    "start": "2027-03-21",
-    "description": "Who will lift the Carabao Cup at Wembley Stadium in 2027?",
-    "days_until": 105
+    "summary": "12:30 England v France",
+    "start": "2027-03-06",
+    "description": "The 2025 European champions will meet France under the arch on Saturday 6 March 2027",
+    "days_until": 89
   },
   "events": [
+    {
+      "summary": "12:30 England v France",
+      "start": "2027-03-06",
+      "description": "The 2025 European champions will meet France under the arch on Saturday 6 March 2027"
+    },
     {
       "summary": "The Carabao Cup Final",
       "start": "2027-03-21",

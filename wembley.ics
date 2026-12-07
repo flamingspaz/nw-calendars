@@ -3,6 +3,14 @@ VERSION:2.0
 PRODID:-//Pesky Potato//pesky.moe//EN
 X-WR-CALNAME:Wembley Stadium
 BEGIN:VEVENT
+SUMMARY:12:30 England v France
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+UID:22920a65c067a119a831326f84d42dbd6d8656e2@flamingspaz.github.io
+DESCRIPTION:The 2025 European champions will meet France under the arch on
+  Saturday 6 March 2027
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Carabao Cup Final
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
