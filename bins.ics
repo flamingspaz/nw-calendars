@@ -4,20 +4,6 @@ PRODID:-//Pesky Potato//pesky.moe//EN
 X-WR-CALNAME:Bins
 SUMMARY:Harrow Bin Calendar
 BEGIN:VEVENT
-SUMMARY:✅ Recycling Waste
-DTSTART;TZID=Europe/London:20261207T124205
-DTEND;TZID=Europe/London:20261207T124705
-UID:5d3f252661fb10be45adffcb070522642cbd4001@flamingspaz.github.io
-DESCRIPTION:Bins were collected successfully
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:✅ Food Waste
-DTSTART;TZID=Europe/London:20261214T094451
-DTEND;TZID=Europe/London:20261214T094951
-UID:c4701270551b360db7ae6c72797eabc05d1faf63@flamingspaz.github.io
-DESCRIPTION:Bins were collected successfully
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:✅ General Waste
 DTSTART;TZID=Europe/London:20261214T114256
 DTEND;TZID=Europe/London:20261214T114756
@@ -25,24 +11,24 @@ UID:146c650cd5680b3734885803f88bd228cb5a1086@flamingspaz.github.io
 DESCRIPTION:Bins were collected successfully
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Food Waste
-DTSTART;TZID=Europe/London:20261221T050000
-DTEND;TZID=Europe/London:20261221T050500
-UID:b7b11c6badfc8d5fd16795b76eb12b2e8bd814c5@flamingspaz.github.io
-DESCRIPTION:Please put your bins outside of your property before 6:30am on
-  your collection day.\n\n                            ❓Do you need to ord
- er more food waste bio bags? You can order more bags online at https://www
- .harrow.gov.uk/bins-waste-recycling/food-waste-bio-bags\n\n               
-              Bin\, Waste & Recycling\n                            https://
- www.harrow.gov.uk/bins-waste-recycling\n\n                            What
-  goes in which bin?\n                            https://www.harrow.gov.uk
- /binguide
+SUMMARY:✅ Recycling Waste
+DTSTART;TZID=Europe/London:20261221T091911
+DTEND;TZID=Europe/London:20261221T092411
+UID:31f3fc9607012e4956e2d234774a2583c6df0494@flamingspaz.github.io
+DESCRIPTION:Bins were collected successfully
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Recycling Waste
-DTSTART;TZID=Europe/London:20261221T050000
-DTEND;TZID=Europe/London:20261221T050500
-UID:2809bfec8e5983131aabcd7013fe3079a25b19ce@flamingspaz.github.io
+SUMMARY:✅ Food Waste
+DTSTART;TZID=Europe/London:20261221T094526
+DTEND;TZID=Europe/London:20261221T095026
+UID:a3cf5aa0c7ecf2c8a242a53e8967e69964f0a261@flamingspaz.github.io
+DESCRIPTION:Bins were collected successfully
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Food Waste
+DTSTART;TZID=Europe/London:20261229T050000
+DTEND;TZID=Europe/London:20261229T050500
+UID:9346cb91098de48a44fab487c5261e76c84aee0d@flamingspaz.github.io
 DESCRIPTION:Please put your bins outside of your property before 6:30am on
   your collection day.\n\n                            ❓Do you need to ord
  er more food waste bio bags? You can order more bags online at https://www
@@ -57,6 +43,20 @@ SUMMARY:General Waste
 DTSTART;TZID=Europe/London:20261229T050000
 DTEND;TZID=Europe/London:20261229T050500
 UID:4fe0a8a22e1ea268934e663d1e3335f7bd6b4c48@flamingspaz.github.io
+DESCRIPTION:Please put your bins outside of your property before 6:30am on
+  your collection day.\n\n                            ❓Do you need to ord
+ er more food waste bio bags? You can order more bags online at https://www
+ .harrow.gov.uk/bins-waste-recycling/food-waste-bio-bags\n\n               
+              Bin\, Waste & Recycling\n                            https://
+ www.harrow.gov.uk/bins-waste-recycling\n\n                            What
+  goes in which bin?\n                            https://www.harrow.gov.uk
+ /binguide
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recycling Waste
+DTSTART;TZID=Europe/London:20270105T050000
+DTEND;TZID=Europe/London:20270105T050500
+UID:30b2ed6483b8dd49925f31a3d6b342539de5a709@flamingspaz.github.io
 DESCRIPTION:Please put your bins outside of your property before 6:30am on
   your collection day.\n\n                            ❓Do you need to ord
  er more food waste bio bags? You can order more bags online at https://www
